@@ -1,0 +1,10 @@
+body {
+  cursor: url('gpaint.png') 0 0, auto;
+}
+
+
+.script {
+  font-family: "Great Vibes", cursive;
+  font-size: 2em;
+  color: #6a1b9a;
+}
